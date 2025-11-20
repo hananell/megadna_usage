@@ -1,0 +1,297 @@
+##gff-version 3
+#!gff-spec-version 1.21
+#!processor NCBI annotwriter
+##sequence-region MZ560701.1 1 169046
+##species https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=2863277
+MZ560701.1	Genbank	region	1	169046	.	+	.	ID=MZ560701.1:1..169046;Dbxref=taxon:2863277;collected-by=Roshan Nepal;country=Nepal;gbkey=Src;genome=genomic;identified-by=Roshan Nepal;isolation-source=Bagmati river;mol_type=genomic DNA;nat-host=Escherichia coli
+MZ560701.1	Genbank	CDS	1	2214	.	+	0	ID=cds-QYC95418.1;Dbxref=NCBI_GP:QYC95418.1;Name=QYC95418.1;gbkey=CDS;product=rIIA lysis inhibitor;protein_id=QYC95418.1;transl_table=11
+MZ560701.1	Genbank	CDS	2224	3171	.	+	0	ID=cds-QYC95419.1;Dbxref=NCBI_GP:QYC95419.1;Name=QYC95419.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95419.1;transl_table=11
+MZ560701.1	Genbank	CDS	3214	3501	.	+	0	ID=cds-QYC95420.1;Dbxref=NCBI_GP:QYC95420.1;Name=QYC95420.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95420.1;transl_table=11
+MZ560701.1	Genbank	CDS	3437	3994	.	+	0	ID=cds-QYC95421.1;Dbxref=NCBI_GP:QYC95421.1;Name=QYC95421.1;gbkey=CDS;product=endonuclease;protein_id=QYC95421.1;transl_table=11
+MZ560701.1	Genbank	CDS	4063	4326	.	+	0	ID=cds-QYC95422.1;Dbxref=NCBI_GP:QYC95422.1;Name=QYC95422.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95422.1;transl_table=11
+MZ560701.1	Genbank	CDS	4406	4516	.	+	0	ID=cds-QYC95423.1;Dbxref=NCBI_GP:QYC95423.1;Name=QYC95423.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95423.1;transl_table=11
+MZ560701.1	Genbank	CDS	4577	4777	.	+	0	ID=cds-QYC95424.1;Dbxref=NCBI_GP:QYC95424.1;Name=QYC95424.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95424.1;transl_table=11
+MZ560701.1	Genbank	CDS	4780	4869	.	+	0	ID=cds-QYC95425.1;Dbxref=NCBI_GP:QYC95425.1;Name=QYC95425.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95425.1;transl_table=11
+MZ560701.1	Genbank	CDS	4854	5300	.	+	0	ID=cds-QYC95426.1;Dbxref=NCBI_GP:QYC95426.1;Name=QYC95426.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95426.1;transl_table=11
+MZ560701.1	Genbank	CDS	5353	5499	.	+	0	ID=cds-QYC95427.1;Dbxref=NCBI_GP:QYC95427.1;Name=QYC95427.1;gbkey=CDS;product=acridine resistance;protein_id=QYC95427.1;transl_table=11
+MZ560701.1	Genbank	CDS	5499	5639	.	+	0	ID=cds-QYC95428.1;Dbxref=NCBI_GP:QYC95428.1;Name=QYC95428.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95428.1;transl_table=11
+MZ560701.1	Genbank	CDS	5644	6969	.	+	0	ID=cds-QYC95429.1;Dbxref=NCBI_GP:QYC95429.1;Name=QYC95429.1;gbkey=CDS;product=DNA topoisomerase;protein_id=QYC95429.1;transl_table=11
+MZ560701.1	Genbank	CDS	6947	7036	.	-	0	ID=cds-QYC95430.1;Dbxref=NCBI_GP:QYC95430.1;Name=QYC95430.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95430.1;transl_table=11
+MZ560701.1	Genbank	CDS	7156	7371	.	+	0	ID=cds-QYC95431.1;Dbxref=NCBI_GP:QYC95431.1;Name=QYC95431.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95431.1;transl_table=11
+MZ560701.1	Genbank	CDS	7476	8108	.	+	0	ID=cds-QYC95432.1;Dbxref=NCBI_GP:QYC95432.1;Name=QYC95432.1;Note=Putative transcriptional regulator MotA (ACLAME 1235);gbkey=CDS;product=putative transcriptional regulator;protein_id=QYC95432.1;transl_table=11
+MZ560701.1	Genbank	CDS	8119	8463	.	+	0	ID=cds-QYC95433.1;Dbxref=NCBI_GP:QYC95433.1;Name=QYC95433.1;gbkey=CDS;product=anti-restriction nuclease;protein_id=QYC95433.1;transl_table=11
+MZ560701.1	Genbank	CDS	8460	8921	.	+	0	ID=cds-QYC95434.1;Dbxref=NCBI_GP:QYC95434.1;Name=QYC95434.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95434.1;transl_table=11
+MZ560701.1	Genbank	CDS	8921	9202	.	+	0	ID=cds-QYC95435.1;Dbxref=NCBI_GP:QYC95435.1;Name=QYC95435.1;gbkey=CDS;product=anti-restriction nuclease;protein_id=QYC95435.1;transl_table=11
+MZ560701.1	Genbank	CDS	9189	9404	.	+	0	ID=cds-QYC95436.1;Dbxref=NCBI_GP:QYC95436.1;Name=QYC95436.1;gbkey=CDS;product=anti-restriction nuclease;protein_id=QYC95436.1;transl_table=11
+MZ560701.1	Genbank	CDS	9401	9787	.	+	0	ID=cds-QYC95437.1;Dbxref=NCBI_GP:QYC95437.1;Name=QYC95437.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95437.1;transl_table=11
+MZ560701.1	Genbank	CDS	9777	9938	.	+	0	ID=cds-QYC95438.1;Dbxref=NCBI_GP:QYC95438.1;Name=QYC95438.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95438.1;transl_table=11
+MZ560701.1	Genbank	CDS	9985	10257	.	+	0	ID=cds-QYC95439.1;Dbxref=NCBI_GP:QYC95439.1;Name=QYC95439.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95439.1;transl_table=11
+MZ560701.1	Genbank	CDS	10258	10917	.	-	0	ID=cds-QYC95440.1;Dbxref=NCBI_GP:QYC95440.1;Name=QYC95440.1;gbkey=CDS;product=holin;protein_id=QYC95440.1;transl_table=11
+MZ560701.1	Genbank	CDS	10927	11478	.	-	0	ID=cds-QYC95441.1;Dbxref=NCBI_GP:QYC95441.1;Name=QYC95441.1;gbkey=CDS;product=tail fiber protein;protein_id=QYC95441.1;transl_table=11
+MZ560701.1	Genbank	CDS	11509	14751	.	-	0	ID=cds-QYC95442.1;Dbxref=NCBI_GP:QYC95442.1;Name=QYC95442.1;gbkey=CDS;product=tail fiber protein;protein_id=QYC95442.1;transl_table=11
+MZ560701.1	Genbank	CDS	14760	15425	.	-	0	ID=cds-QYC95443.1;Dbxref=NCBI_GP:QYC95443.1;Name=QYC95443.1;gbkey=CDS;product=tail connector protein;protein_id=QYC95443.1;transl_table=11
+MZ560701.1	Genbank	CDS	15488	16615	.	-	0	ID=cds-QYC95444.1;Dbxref=NCBI_GP:QYC95444.1;Name=QYC95444.1;gbkey=CDS;product=long tail fiber;protein_id=QYC95444.1;transl_table=11
+MZ560701.1	Genbank	CDS	16624	20499	.	-	0	ID=cds-QYC95445.1;Dbxref=NCBI_GP:QYC95445.1;Name=QYC95445.1;gbkey=CDS;product=long tail fiber;protein_id=QYC95445.1;transl_table=11
+MZ560701.1	Genbank	CDS	20603	21520	.	+	0	ID=cds-QYC95446.1;Dbxref=NCBI_GP:QYC95446.1;Name=QYC95446.1;gbkey=CDS;product=ribonuclease H;protein_id=QYC95446.1;transl_table=11
+MZ560701.1	Genbank	CDS	21528	21797	.	+	0	ID=cds-QYC95447.1;Dbxref=NCBI_GP:QYC95447.1;Name=QYC95447.1;Note=Phage double-stranded DNA binding protein #T4- like dsbA%2C late transcriptional regulation #T4 GC1668;gbkey=CDS;product=double-stranded DNA binding protein;protein_id=QYC95447.1;transl_table=11
+MZ560701.1	Genbank	CDS	21775	22113	.	+	0	ID=cds-QYC95448.1;Dbxref=NCBI_GP:QYC95448.1;Name=QYC95448.1;gbkey=CDS;product=transcriptional regulator;protein_id=QYC95448.1;transl_table=11
+MZ560701.1	Genbank	CDS	22110	22763	.	+	0	ID=cds-QYC95449.1;Dbxref=NCBI_GP:QYC95449.1;Name=QYC95449.1;gbkey=CDS;product=DNA helicase loader;protein_id=QYC95449.1;transl_table=11
+MZ560701.1	Genbank	CDS	22886	23785	.	+	0	ID=cds-QYC95450.1;Dbxref=NCBI_GP:QYC95450.1;Name=QYC95450.1;gbkey=CDS;product=single stranded DNA-binding protein;protein_id=QYC95450.1;transl_table=11
+MZ560701.1	Genbank	CDS	23899	24303	.	+	0	ID=cds-QYC95451.1;Dbxref=NCBI_GP:QYC95451.1;Name=QYC95451.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95451.1;transl_table=11
+MZ560701.1	Genbank	CDS	24368	24616	.	+	0	ID=cds-QYC95452.1;Dbxref=NCBI_GP:QYC95452.1;Name=QYC95452.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95452.1;transl_table=11
+MZ560701.1	Genbank	CDS	24619	24867	.	+	0	ID=cds-QYC95453.1;Dbxref=NCBI_GP:QYC95453.1;Name=QYC95453.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95453.1;transl_table=11
+MZ560701.1	Genbank	CDS	24860	25447	.	+	0	ID=cds-QYC95454.1;Dbxref=NCBI_GP:QYC95454.1;Name=QYC95454.1;gbkey=CDS;product=dihydrofolate reductase;protein_id=QYC95454.1;transl_table=11
+MZ560701.1	Genbank	CDS	25444	26304	.	+	0	ID=cds-QYC95455.1;Dbxref=NCBI_GP:QYC95455.1;Name=QYC95455.1;gbkey=CDS;product=thymidylate synthase;protein_id=QYC95455.1;transl_table=11
+MZ560701.1	Genbank	CDS	26306	26560	.	+	0	ID=cds-QYC95456.1;Dbxref=NCBI_GP:QYC95456.1;Name=QYC95456.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95456.1;transl_table=11
+MZ560701.1	Genbank	CDS	26648	28903	.	+	0	ID=cds-QYC95457.1;Dbxref=NCBI_GP:QYC95457.1;Name=QYC95457.1;gbkey=CDS;product=ribonucleotide reductase of class Ia (aerobic)%2C alpha subunit;protein_id=QYC95457.1;transl_table=11
+MZ560701.1	Genbank	CDS	28956	30134	.	+	0	ID=cds-QYC95458.1;Dbxref=NCBI_GP:QYC95458.1;Name=QYC95458.1;gbkey=CDS;product=ribonucleotide reductase of class Ia (aerobic)%2C beta subunit;protein_id=QYC95458.1;transl_table=11
+MZ560701.1	Genbank	CDS	30161	30571	.	+	0	ID=cds-QYC95459.1;Dbxref=NCBI_GP:QYC95459.1;Name=QYC95459.1;gbkey=CDS;product=endonuclease;protein_id=QYC95459.1;transl_table=11
+MZ560701.1	Genbank	CDS	30626	31750	.	+	0	ID=cds-QYC95460.1;Dbxref=NCBI_GP:QYC95460.1;Name=QYC95460.1;gbkey=CDS;product=RNA ligase;protein_id=QYC95460.1;transl_table=11
+MZ560701.1	Genbank	CDS	31750	32313	.	+	0	ID=cds-QYC95461.1;Dbxref=NCBI_GP:QYC95461.1;Name=QYC95461.1;Note=Putative phage alc transcription terminator (ACLAME 1242);gbkey=CDS;product=putative transcription terminator;protein_id=QYC95461.1;transl_table=11
+MZ560701.1	Genbank	CDS	32301	32657	.	+	0	ID=cds-QYC95462.1;Dbxref=NCBI_GP:QYC95462.1;Name=QYC95462.1;gbkey=CDS;product=spanin Rz;protein_id=QYC95462.1;transl_table=11
+MZ560701.1	Genbank	CDS	32654	32944	.	+	0	ID=cds-QYC95463.1;Dbxref=NCBI_GP:QYC95463.1;Name=QYC95463.1;gbkey=CDS;product=outer membrane lipoprotein Rz1;protein_id=QYC95463.1;transl_table=11
+MZ560701.1	Genbank	CDS	32935	33159	.	+	0	ID=cds-QYC95464.1;Dbxref=NCBI_GP:QYC95464.1;Name=QYC95464.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95464.1;transl_table=11
+MZ560701.1	Genbank	CDS	33217	33516	.	+	0	ID=cds-QYC95465.1;Dbxref=NCBI_GP:QYC95465.1;Name=QYC95465.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95465.1;transl_table=11
+MZ560701.1	Genbank	CDS	33516	33707	.	+	0	ID=cds-QYC95466.1;Dbxref=NCBI_GP:QYC95466.1;Name=QYC95466.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95466.1;transl_table=11
+MZ560701.1	Genbank	CDS	33827	34603	.	+	0	ID=cds-QYC95467.1;Dbxref=NCBI_GP:QYC95467.1;Name=QYC95467.1;Note=3'-phosphatase%2C 5'-polynucleotide kinase%2C phage- associated #T4-like phage PseT #T4 GC1648;gbkey=CDS;product=3'-phosphatase%2C 5'-polynucleotide kinase;protein_id=QYC95467.1;transl_table=11
+MZ560701.1	Genbank	CDS	34603	34794	.	+	0	ID=cds-QYC95468.1;Dbxref=NCBI_GP:QYC95468.1;Name=QYC95468.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95468.1;transl_table=11
+MZ560701.1	Genbank	CDS	34775	34999	.	+	0	ID=cds-QYC95469.1;Dbxref=NCBI_GP:QYC95469.1;Name=QYC95469.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95469.1;transl_table=11
+MZ560701.1	Genbank	CDS	35007	35282	.	+	0	ID=cds-QYC95470.1;Dbxref=NCBI_GP:QYC95470.1;Name=QYC95470.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95470.1;transl_table=11
+MZ560701.1	Genbank	CDS	35343	35579	.	+	0	ID=cds-QYC95471.1;Dbxref=NCBI_GP:QYC95471.1;Name=QYC95471.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95471.1;transl_table=11
+MZ560701.1	Genbank	CDS	35566	35691	.	+	0	ID=cds-QYC95472.1;Dbxref=NCBI_GP:QYC95472.1;Name=QYC95472.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95472.1;transl_table=11
+MZ560701.1	Genbank	CDS	35700	36692	.	+	0	ID=cds-QYC95473.1;Dbxref=NCBI_GP:QYC95473.1;Name=QYC95473.1;gbkey=CDS;product=2-keto-3-deoxy-D-arabino-heptulosonate-7- phosphate synthase I alpha;protein_id=QYC95473.1;transl_table=11
+MZ560701.1	Genbank	CDS	36692	37273	.	+	0	ID=cds-QYC95474.1;Dbxref=NCBI_GP:QYC95474.1;Name=QYC95474.1;gbkey=CDS;product=dCMP deaminase;protein_id=QYC95474.1;transl_table=11
+MZ560701.1	Genbank	CDS	37275	37571	.	+	0	ID=cds-QYC95475.1;Dbxref=NCBI_GP:QYC95475.1;Name=QYC95475.1;gbkey=CDS;product=tail fiber protein;protein_id=QYC95475.1;transl_table=11
+MZ560701.1	Genbank	CDS	37629	37961	.	+	0	ID=cds-QYC95476.1;Dbxref=NCBI_GP:QYC95476.1;Name=QYC95476.1;gbkey=CDS;product=head assembly chaperone protein;protein_id=QYC95476.1;transl_table=11
+MZ560701.1	Genbank	CDS	38086	38334	.	+	0	ID=cds-QYC95477.1;Dbxref=NCBI_GP:QYC95477.1;Name=QYC95477.1;gbkey=CDS;product=rIII lysis inhibitor accessory;protein_id=QYC95477.1;transl_table=11
+MZ560701.1	Genbank	CDS	38418	38540	.	+	0	ID=cds-QYC95478.1;Dbxref=NCBI_GP:QYC95478.1;Name=QYC95478.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95478.1;transl_table=11
+MZ560701.1	Genbank	CDS	38597	38776	.	+	0	ID=cds-QYC95479.1;Dbxref=NCBI_GP:QYC95479.1;Name=QYC95479.1;Note=Phage protein (ACLAME 1241);gbkey=CDS;product=hypothetical protein;protein_id=QYC95479.1;transl_table=11
+MZ560701.1	Genbank	CDS	38804	38941	.	+	0	ID=cds-QYC95480.1;Dbxref=NCBI_GP:QYC95480.1;Name=QYC95480.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95480.1;transl_table=11
+MZ560701.1	Genbank	CDS	38907	39275	.	+	0	ID=cds-QYC95481.1;Dbxref=NCBI_GP:QYC95481.1;Name=QYC95481.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95481.1;transl_table=11
+MZ560701.1	Genbank	CDS	39350	39715	.	+	0	ID=cds-QYC95482.1;Dbxref=NCBI_GP:QYC95482.1;Name=QYC95482.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95482.1;transl_table=11
+MZ560701.1	Genbank	CDS	39751	40365	.	+	0	ID=cds-QYC95483.1;Dbxref=NCBI_GP:QYC95483.1;Name=QYC95483.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95483.1;transl_table=11
+MZ560701.1	Genbank	CDS	40420	40617	.	+	0	ID=cds-QYC95484.1;Dbxref=NCBI_GP:QYC95484.1;Name=QYC95484.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95484.1;transl_table=11
+MZ560701.1	Genbank	CDS	40607	40819	.	+	0	ID=cds-QYC95485.1;Dbxref=NCBI_GP:QYC95485.1;Name=QYC95485.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95485.1;transl_table=11
+MZ560701.1	Genbank	CDS	40812	41270	.	+	0	ID=cds-QYC95486.1;Dbxref=NCBI_GP:QYC95486.1;Name=QYC95486.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95486.1;transl_table=11
+MZ560701.1	Genbank	CDS	41267	42082	.	+	0	ID=cds-QYC95487.1;Dbxref=NCBI_GP:QYC95487.1;Name=QYC95487.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95487.1;transl_table=11
+MZ560701.1	Genbank	CDS	42092	42361	.	+	0	ID=cds-QYC95488.1;Dbxref=NCBI_GP:QYC95488.1;Name=QYC95488.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95488.1;transl_table=11
+MZ560701.1	Genbank	CDS	42358	43851	.	+	0	ID=cds-QYC95489.1;Dbxref=NCBI_GP:QYC95489.1;Name=QYC95489.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95489.1;transl_table=11
+MZ560701.1	Genbank	CDS	43851	44039	.	+	0	ID=cds-QYC95490.1;Dbxref=NCBI_GP:QYC95490.1;Name=QYC95490.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95490.1;transl_table=11
+MZ560701.1	Genbank	CDS	44095	46182	.	+	0	ID=cds-QYC95491.1;Dbxref=NCBI_GP:QYC95491.1;Name=QYC95491.1;Note=Putative RNA polymerase-ADP-ribosyltransferase Alt (ACLAME 423);gbkey=CDS;product=putative RNA polymerase-ADP-ribosyltransferase;protein_id=QYC95491.1;transl_table=11
+MZ560701.1	Genbank	CDS	46241	46534	.	+	0	ID=cds-QYC95492.1;Dbxref=NCBI_GP:QYC95492.1;Name=QYC95492.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95492.1;transl_table=11
+MZ560701.1	Genbank	CDS	46567	47529	.	-	0	ID=cds-QYC95493.1;Dbxref=NCBI_GP:QYC95493.1;Name=QYC95493.1;gbkey=CDS;product=tail assembly protein;protein_id=QYC95493.1;transl_table=11
+MZ560701.1	Genbank	CDS	47529	48638	.	-	0	ID=cds-QYC95494.1;Dbxref=NCBI_GP:QYC95494.1;Name=QYC95494.1;Note=baseplate tail tube cap (T4-like gp48);gbkey=CDS;product=baseplate tail tube cap;protein_id=QYC95494.1;transl_table=11
+MZ560701.1	Genbank	CDS	48647	50419	.	-	0	ID=cds-QYC95495.1;Dbxref=NCBI_GP:QYC95495.1;Name=QYC95495.1;gbkey=CDS;product=baseplate hub;protein_id=QYC95495.1;transl_table=11
+MZ560701.1	Genbank	CDS	50416	50949	.	-	0	ID=cds-QYC95496.1;Dbxref=NCBI_GP:QYC95496.1;Name=QYC95496.1;gbkey=CDS;product=baseplate hub;protein_id=QYC95496.1;transl_table=11
+MZ560701.1	Genbank	CDS	50897	52069	.	-	0	ID=cds-QYC95497.1;Dbxref=NCBI_GP:QYC95497.1;Name=QYC95497.1;gbkey=CDS;product=baseplate hub subunit;protein_id=QYC95497.1;transl_table=11
+MZ560701.1	Genbank	CDS	52066	52818	.	-	0	ID=cds-QYC95498.1;Dbxref=NCBI_GP:QYC95498.1;Name=QYC95498.1;gbkey=CDS;product=baseplate;protein_id=QYC95498.1;transl_table=11
+MZ560701.1	Genbank	CDS	52866	53492	.	+	0	ID=cds-QYC95499.1;Dbxref=NCBI_GP:QYC95499.1;Name=QYC95499.1;Note=baseplate assembly chaperone (T4-like gp26);gbkey=CDS;product=baseplate assembly chaperone;protein_id=QYC95499.1;transl_table=11
+MZ560701.1	Genbank	CDS	53492	53890	.	+	0	ID=cds-QYC95500.1;Dbxref=NCBI_GP:QYC95500.1;Name=QYC95500.1;Note=baseplate wedge subunit (T4-like gp25);gbkey=CDS;product=baseplate wedge subunit;protein_id=QYC95500.1;transl_table=11
+MZ560701.1	Genbank	CDS	53890	54384	.	+	0	ID=cds-QYC95501.1;Dbxref=NCBI_GP:QYC95501.1;Name=QYC95501.1;gbkey=CDS;product=single stranded DNA-binding protein;protein_id=QYC95501.1;transl_table=11
+MZ560701.1	Genbank	CDS	54384	54608	.	+	0	ID=cds-QYC95502.1;Dbxref=NCBI_GP:QYC95502.1;Name=QYC95502.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95502.1;transl_table=11
+MZ560701.1	Genbank	CDS	54641	54808	.	+	0	ID=cds-QYC95503.1;Dbxref=NCBI_GP:QYC95503.1;Name=QYC95503.1;Note=Phage protein (ACLAME 856);gbkey=CDS;product=hypothetical protein;protein_id=QYC95503.1;transl_table=11
+MZ560701.1	Genbank	CDS	54865	55098	.	-	0	ID=cds-QYC95504.1;Dbxref=NCBI_GP:QYC95504.1;Name=QYC95504.1;gbkey=CDS;product=DNA helicase;protein_id=QYC95504.1;transl_table=11
+MZ560701.1	Genbank	CDS	55124	56638	.	-	0	ID=cds-QYC95505.1;Dbxref=NCBI_GP:QYC95505.1;Name=QYC95505.1;gbkey=CDS;product=DNA helicase;protein_id=QYC95505.1;transl_table=11
+MZ560701.1	Genbank	CDS	56689	57357	.	+	0	ID=cds-QYC95506.1;Dbxref=NCBI_GP:QYC95506.1;Name=QYC95506.1;Note=Inh inhibitor of gp21 prohead protease;gbkey=CDS;product=inhibitor of prohead protease;protein_id=QYC95506.1;transl_table=11
+MZ560701.1	Genbank	CDS	57367	58497	.	+	0	ID=cds-QYC95507.1;Dbxref=NCBI_GP:QYC95507.1;Name=QYC95507.1;gbkey=CDS;product=capsid and scaffold protein;protein_id=QYC95507.1;transl_table=11
+MZ560701.1	Genbank	CDS	58599	58793	.	+	0	ID=cds-QYC95508.1;Dbxref=NCBI_GP:QYC95508.1;Name=QYC95508.1;Note=Phage protein (ACLAME 967);gbkey=CDS;product=hypothetical protein;protein_id=QYC95508.1;transl_table=11
+MZ560701.1	Genbank	CDS	58790	59041	.	+	0	ID=cds-QYC95509.1;Dbxref=NCBI_GP:QYC95509.1;Name=QYC95509.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95509.1;transl_table=11
+MZ560701.1	Genbank	CDS	59161	59880	.	+	0	ID=cds-QYC95510.1;Dbxref=NCBI_GP:QYC95510.1;Name=QYC95510.1;gbkey=CDS;product=RNA ligase;protein_id=QYC95510.1;transl_table=11
+MZ560701.1	Genbank	CDS	59849	60160	.	+	0	ID=cds-QYC95511.1;Dbxref=NCBI_GP:QYC95511.1;Name=QYC95511.1;gbkey=CDS;product=RNA ligase;protein_id=QYC95511.1;transl_table=11
+MZ560701.1	Genbank	CDS	60191	61474	.	-	0	ID=cds-QYC95512.1;Dbxref=NCBI_GP:QYC95512.1;Name=QYC95512.1;gbkey=CDS;product=capsid vertex protein;protein_id=QYC95512.1;transl_table=11
+MZ560701.1	Genbank	CDS	61576	61845	.	+	0	ID=cds-QYC95513.1;Dbxref=NCBI_GP:QYC95513.1;Name=QYC95513.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95513.1;transl_table=11
+MZ560701.1	Genbank	CDS	61898	63466	.	-	0	ID=cds-QYC95514.1;Dbxref=NCBI_GP:QYC95514.1;Name=QYC95514.1;gbkey=CDS;product=major capsid protein;protein_id=QYC95514.1;transl_table=11
+MZ560701.1	Genbank	CDS	63484	64296	.	-	0	ID=cds-QYC95515.1;Dbxref=NCBI_GP:QYC95515.1;Name=QYC95515.1;Note=prohead assembly (scaffolding) protein;gbkey=CDS;product=prohead assembly protein;protein_id=QYC95515.1;transl_table=11
+MZ560701.1	Genbank	CDS	64330	64971	.	-	0	ID=cds-QYC95516.1;Dbxref=NCBI_GP:QYC95516.1;Name=QYC95516.1;Note=prohead assembly (scaffolding) protein;gbkey=CDS;product=prohead assembly protein;protein_id=QYC95516.1;transl_table=11
+MZ560701.1	Genbank	CDS	64971	65396	.	-	0	ID=cds-QYC95517.1;Dbxref=NCBI_GP:QYC95517.1;Name=QYC95517.1;gbkey=CDS;product=capsid and scaffold protein;protein_id=QYC95517.1;transl_table=11
+MZ560701.1	Genbank	CDS	65396	65632	.	-	0	ID=cds-QYC95518.1;Dbxref=NCBI_GP:QYC95518.1;Name=QYC95518.1;gbkey=CDS;product=prohead core protein;protein_id=QYC95518.1;transl_table=11
+MZ560701.1	Genbank	CDS	65632	67203	.	-	0	ID=cds-QYC95519.1;Dbxref=NCBI_GP:QYC95519.1;Name=QYC95519.1;gbkey=CDS;product=putative portal vertex protein;protein_id=QYC95519.1;transl_table=11
+MZ560701.1	Genbank	CDS	67200	67304	.	-	0	ID=cds-QYC95520.1;Dbxref=NCBI_GP:QYC95520.1;Name=QYC95520.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95520.1;transl_table=11
+MZ560701.1	Genbank	CDS	67288	67779	.	-	0	ID=cds-QYC95521.1;Dbxref=NCBI_GP:QYC95521.1;Name=QYC95521.1;gbkey=CDS;product=tail tube;protein_id=QYC95521.1;transl_table=11
+MZ560701.1	Genbank	CDS	67892	69874	.	-	0	ID=cds-QYC95522.1;Dbxref=NCBI_GP:QYC95522.1;Name=QYC95522.1;gbkey=CDS;product=tail sheath;protein_id=QYC95522.1;transl_table=11
+MZ560701.1	Genbank	CDS	69905	71740	.	-	0	ID=cds-QYC95523.1;Dbxref=NCBI_GP:QYC95523.1;Name=QYC95523.1;Note=terminase%2C large subunit (T4-like headful);gbkey=CDS;product=terminase large subunit;protein_id=QYC95523.1;transl_table=11
+MZ560701.1	Genbank	CDS	71724	72218	.	-	0	ID=cds-QYC95524.1;Dbxref=NCBI_GP:QYC95524.1;Name=QYC95524.1;gbkey=CDS;product=terminase small subunit;protein_id=QYC95524.1;transl_table=11
+MZ560701.1	Genbank	CDS	72228	73049	.	-	0	ID=cds-QYC95525.1;Dbxref=NCBI_GP:QYC95525.1;Name=QYC95525.1;Note=tail completion protein (T4-like gp15);gbkey=CDS;product=tail completion protein;protein_id=QYC95525.1;transl_table=11
+MZ560701.1	Genbank	CDS	73102	73866	.	-	0	ID=cds-QYC95526.1;Dbxref=NCBI_GP:QYC95526.1;Name=QYC95526.1;gbkey=CDS;product=neck protein;protein_id=QYC95526.1;transl_table=11
+MZ560701.1	Genbank	CDS	73868	74794	.	-	0	ID=cds-QYC95527.1;Dbxref=NCBI_GP:QYC95527.1;Name=QYC95527.1;gbkey=CDS;product=neck protein;protein_id=QYC95527.1;transl_table=11
+MZ560701.1	Genbank	CDS	74827	76275	.	-	0	ID=cds-QYC95528.1;Dbxref=NCBI_GP:QYC95528.1;Name=QYC95528.1;Note=fibritin (wac) protein;gbkey=CDS;product=fibritin protein;protein_id=QYC95528.1;transl_table=11
+MZ560701.1	Genbank	CDS	76275	77948	.	-	0	ID=cds-QYC95529.1;Dbxref=NCBI_GP:QYC95529.1;Name=QYC95529.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95529.1;transl_table=11
+MZ560701.1	Genbank	CDS	77945	78604	.	-	0	ID=cds-QYC95530.1;Dbxref=NCBI_GP:QYC95530.1;Name=QYC95530.1;gbkey=CDS;product=baseplate wedge subunit and tail pin;protein_id=QYC95530.1;transl_table=11
+MZ560701.1	Genbank	CDS	78604	80409	.	-	0	ID=cds-QYC95531.1;Dbxref=NCBI_GP:QYC95531.1;Name=QYC95531.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95531.1;transl_table=11
+MZ560701.1	Genbank	CDS	80409	81281	.	-	0	ID=cds-QYC95532.1;Dbxref=NCBI_GP:QYC95532.1;Name=QYC95532.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95532.1;transl_table=11
+MZ560701.1	Genbank	CDS	81354	82358	.	-	0	ID=cds-QYC95533.1;Dbxref=NCBI_GP:QYC95533.1;Name=QYC95533.1;Note=baseplate wedge subunit (T4-like gp8);gbkey=CDS;product=baseplate wedge subunit;protein_id=QYC95533.1;transl_table=11
+MZ560701.1	Genbank	CDS	82351	85449	.	-	0	ID=cds-QYC95534.1;Dbxref=NCBI_GP:QYC95534.1;Name=QYC95534.1;Note=baseplate wedge initiator (T4-like gp7);gbkey=CDS;product=baseplate wedge initiator;protein_id=QYC95534.1;transl_table=11
+MZ560701.1	Genbank	CDS	85446	87476	.	-	0	ID=cds-QYC95535.1;Dbxref=NCBI_GP:QYC95535.1;Name=QYC95535.1;Note=baseplate wedge subunit (T4-like gp6);gbkey=CDS;product=baseplate wedge subunit;protein_id=QYC95535.1;transl_table=11
+MZ560701.1	Genbank	CDS	87428	87721	.	-	0	ID=cds-QYC95536.1;Dbxref=NCBI_GP:QYC95536.1;Name=QYC95536.1;Note=Putative phospholipase (ACLAME 172);gbkey=CDS;product=putative phospholipase;protein_id=QYC95536.1;transl_table=11
+MZ560701.1	Genbank	CDS	87724	88239	.	-	0	ID=cds-QYC95537.1;Dbxref=NCBI_GP:QYC95537.1;Name=QYC95537.1;Note=Phage protein (ACLAME 782);gbkey=CDS;product=hypothetical protein;protein_id=QYC95537.1;transl_table=11
+MZ560701.1	Genbank	CDS	88243	89976	.	-	0	ID=cds-QYC95538.1;Dbxref=NCBI_GP:QYC95538.1;Name=QYC95538.1;gbkey=CDS;product=baseplate hub structural protein / lysozyme R;protein_id=QYC95538.1;transl_table=11
+MZ560701.1	Genbank	CDS	89976	90479	.	-	0	ID=cds-QYC95539.1;Dbxref=NCBI_GP:QYC95539.1;Name=QYC95539.1;gbkey=CDS;product=baseplate wedge subunit;protein_id=QYC95539.1;transl_table=11
+MZ560701.1	Genbank	CDS	90469	91062	.	+	0	ID=cds-QYC95540.1;Dbxref=NCBI_GP:QYC95540.1;Name=QYC95540.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95540.1;transl_table=11
+MZ560701.1	Genbank	CDS	91065	91886	.	+	0	ID=cds-QYC95541.1;Dbxref=NCBI_GP:QYC95541.1;Name=QYC95541.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95541.1;transl_table=11
+MZ560701.1	Genbank	CDS	91989	92573	.	+	0	ID=cds-QYC95542.1;Dbxref=NCBI_GP:QYC95542.1;Name=QYC95542.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95542.1;transl_table=11
+MZ560701.1	Genbank	CDS	92627	93361	.	+	0	ID=cds-QYC95543.1;Dbxref=NCBI_GP:QYC95543.1;Name=QYC95543.1;gbkey=CDS;product=deoxynucleoside monophosphate kinase;protein_id=QYC95543.1;transl_table=11
+MZ560701.1	Genbank	CDS	93366	93596	.	+	0	ID=cds-QYC95544.1;Dbxref=NCBI_GP:QYC95544.1;Name=QYC95544.1;gbkey=CDS;product=tail fiber assembly protein;protein_id=QYC95544.1;transl_table=11
+MZ560701.1	Genbank	CDS	93596	94051	.	+	0	ID=cds-QYC95545.1;Dbxref=NCBI_GP:QYC95545.1;Name=QYC95545.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95545.1;transl_table=11
+MZ560701.1	Genbank	CDS	94129	94416	.	+	0	ID=cds-QYC95546.1;Dbxref=NCBI_GP:QYC95546.1;Name=QYC95546.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95546.1;transl_table=11
+MZ560701.1	Genbank	CDS	94488	94673	.	+	0	ID=cds-QYC95547.1;Dbxref=NCBI_GP:QYC95547.1;Name=QYC95547.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95547.1;transl_table=11
+MZ560701.1	Genbank	CDS	94675	95037	.	+	0	ID=cds-QYC95548.1;Dbxref=NCBI_GP:QYC95548.1;Name=QYC95548.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95548.1;transl_table=11
+MZ560701.1	Genbank	CDS	95034	95324	.	+	0	ID=cds-QYC95549.1;Dbxref=NCBI_GP:QYC95549.1;Name=QYC95549.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95549.1;transl_table=11
+MZ560701.1	Genbank	CDS	95329	95844	.	+	0	ID=cds-QYC95550.1;Dbxref=NCBI_GP:QYC95550.1;Name=QYC95550.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95550.1;transl_table=11
+MZ560701.1	Genbank	tRNA	95924	95995	.	-	.	ID=rna-MZ560701.1:95924..95995;Note=rasttk_feature_creation_tool%3DtRNAscan-SE;gbkey=tRNA;product=tRNA-Met
+MZ560701.1	Genbank	exon	95924	95995	.	-	.	ID=exon-MZ560701.1:95924..95995-1;Parent=rna-MZ560701.1:95924..95995;Note=rasttk_feature_creation_tool%3DtRNAscan-SE;gbkey=tRNA;product=tRNA-Met
+MZ560701.1	Genbank	tRNA	96002	96075	.	+	.	ID=rna-MZ560701.1:96002..96075;Note=rasttk_feature_creation_tool%3DtRNAscan-SE;gbkey=tRNA;product=tRNA-Arg
+MZ560701.1	Genbank	exon	96002	96075	.	+	.	ID=exon-MZ560701.1:96002..96075-1;Parent=rna-MZ560701.1:96002..96075;Note=rasttk_feature_creation_tool%3DtRNAscan-SE;gbkey=tRNA;product=tRNA-Arg
+MZ560701.1	Genbank	CDS	96097	96441	.	+	0	ID=cds-QYC95551.1;Dbxref=NCBI_GP:QYC95551.1;Name=QYC95551.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95551.1;transl_table=11
+MZ560701.1	Genbank	CDS	96518	96646	.	+	0	ID=cds-QYC95552.1;Dbxref=NCBI_GP:QYC95552.1;Name=QYC95552.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95552.1;transl_table=11
+MZ560701.1	Genbank	CDS	96652	96795	.	+	0	ID=cds-QYC95553.1;Dbxref=NCBI_GP:QYC95553.1;Name=QYC95553.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95553.1;transl_table=11
+MZ560701.1	Genbank	CDS	96818	97444	.	+	0	ID=cds-QYC95554.1;Dbxref=NCBI_GP:QYC95554.1;Name=QYC95554.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95554.1;transl_table=11
+MZ560701.1	Genbank	CDS	97554	97859	.	+	0	ID=cds-QYC95555.1;Dbxref=NCBI_GP:QYC95555.1;Name=QYC95555.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95555.1;transl_table=11
+MZ560701.1	Genbank	CDS	97928	98092	.	+	0	ID=cds-QYC95556.1;Dbxref=NCBI_GP:QYC95556.1;Name=QYC95556.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95556.1;transl_table=11
+MZ560701.1	Genbank	CDS	98139	98366	.	+	0	ID=cds-QYC95557.1;Dbxref=NCBI_GP:QYC95557.1;Name=QYC95557.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95557.1;transl_table=11
+MZ560701.1	Genbank	CDS	98437	99030	.	+	0	ID=cds-QYC95558.1;Dbxref=NCBI_GP:QYC95558.1;Name=QYC95558.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95558.1;transl_table=11
+MZ560701.1	Genbank	CDS	99080	99676	.	+	0	ID=cds-QYC95559.1;Dbxref=NCBI_GP:QYC95559.1;Name=QYC95559.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95559.1;transl_table=11
+MZ560701.1	Genbank	CDS	99666	100040	.	+	0	ID=cds-QYC95560.1;Dbxref=NCBI_GP:QYC95560.1;Name=QYC95560.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95560.1;transl_table=11
+MZ560701.1	Genbank	CDS	100082	100378	.	+	0	ID=cds-QYC95561.1;Dbxref=NCBI_GP:QYC95561.1;Name=QYC95561.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95561.1;transl_table=11
+MZ560701.1	Genbank	CDS	100375	100680	.	+	0	ID=cds-QYC95562.1;Dbxref=NCBI_GP:QYC95562.1;Name=QYC95562.1;Note=Phage protein (ACLAME 1472);gbkey=CDS;product=hypothetical protein;protein_id=QYC95562.1;transl_table=11
+MZ560701.1	Genbank	CDS	100690	100962	.	+	0	ID=cds-QYC95563.1;Dbxref=NCBI_GP:QYC95563.1;Name=QYC95563.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95563.1;transl_table=11
+MZ560701.1	Genbank	CDS	100972	101169	.	+	0	ID=cds-QYC95564.1;Dbxref=NCBI_GP:QYC95564.1;Name=QYC95564.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95564.1;transl_table=11
+MZ560701.1	Genbank	CDS	101232	101471	.	+	0	ID=cds-QYC95565.1;Dbxref=NCBI_GP:QYC95565.1;Name=QYC95565.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95565.1;transl_table=11
+MZ560701.1	Genbank	CDS	101496	102452	.	+	0	ID=cds-QYC95566.1;Dbxref=NCBI_GP:QYC95566.1;Name=QYC95566.1;Note=Phage protein (ACLAME 1471);gbkey=CDS;product=hypothetical protein;protein_id=QYC95566.1;transl_table=11
+MZ560701.1	Genbank	CDS	102533	102733	.	+	0	ID=cds-QYC95567.1;Dbxref=NCBI_GP:QYC95567.1;Name=QYC95567.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95567.1;transl_table=11
+MZ560701.1	Genbank	CDS	102790	103095	.	+	0	ID=cds-QYC95568.1;Dbxref=NCBI_GP:QYC95568.1;Name=QYC95568.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95568.1;transl_table=11
+MZ560701.1	Genbank	CDS	103097	103783	.	+	0	ID=cds-QYC95569.1;Dbxref=NCBI_GP:QYC95569.1;Name=QYC95569.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95569.1;transl_table=11
+MZ560701.1	Genbank	CDS	103783	104274	.	+	0	ID=cds-QYC95570.1;Dbxref=NCBI_GP:QYC95570.1;Name=QYC95570.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95570.1;transl_table=11
+MZ560701.1	Genbank	CDS	104271	104507	.	+	0	ID=cds-QYC95571.1;Dbxref=NCBI_GP:QYC95571.1;Name=QYC95571.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95571.1;transl_table=11
+MZ560701.1	Genbank	CDS	104497	104955	.	+	0	ID=cds-QYC95572.1;Dbxref=NCBI_GP:QYC95572.1;Name=QYC95572.1;Note=Phage Nudix hydrolase (ACLAME 1506);gbkey=CDS;product=nudix hydrolase;protein_id=QYC95572.1;transl_table=11
+MZ560701.1	Genbank	CDS	104990	105478	.	+	0	ID=cds-QYC95573.1;Dbxref=NCBI_GP:QYC95573.1;Name=QYC95573.1;gbkey=CDS;product=lysozyme R;protein_id=QYC95573.1;transl_table=11
+MZ560701.1	Genbank	CDS	105475	105756	.	+	0	ID=cds-QYC95574.1;Dbxref=NCBI_GP:QYC95574.1;Name=QYC95574.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95574.1;transl_table=11
+MZ560701.1	Genbank	CDS	105815	106228	.	+	0	ID=cds-QYC95575.1;Dbxref=NCBI_GP:QYC95575.1;Name=QYC95575.1;gbkey=CDS;product=endonuclease;protein_id=QYC95575.1;transl_table=11
+MZ560701.1	Genbank	CDS	106241	106351	.	+	0	ID=cds-QYC95576.1;Dbxref=NCBI_GP:QYC95576.1;Name=QYC95576.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95576.1;transl_table=11
+MZ560701.1	Genbank	CDS	106415	106729	.	+	0	ID=cds-QYC95577.1;Dbxref=NCBI_GP:QYC95577.1;Name=QYC95577.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95577.1;transl_table=11
+MZ560701.1	Genbank	CDS	106756	107058	.	+	0	ID=cds-QYC95578.1;Dbxref=NCBI_GP:QYC95578.1;Name=QYC95578.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95578.1;transl_table=11
+MZ560701.1	Genbank	CDS	107116	107244	.	+	0	ID=cds-QYC95579.1;Dbxref=NCBI_GP:QYC95579.1;Name=QYC95579.1;gbkey=CDS;product=endonuclease;protein_id=QYC95579.1;transl_table=11
+MZ560701.1	Genbank	CDS	107274	107927	.	+	0	ID=cds-QYC95580.1;Dbxref=NCBI_GP:QYC95580.1;Name=QYC95580.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95580.1;transl_table=11
+MZ560701.1	Genbank	CDS	107924	108232	.	+	0	ID=cds-QYC95581.1;Dbxref=NCBI_GP:QYC95581.1;Name=QYC95581.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95581.1;transl_table=11
+MZ560701.1	Genbank	CDS	108239	108601	.	+	0	ID=cds-QYC95582.1;Dbxref=NCBI_GP:QYC95582.1;Name=QYC95582.1;gbkey=CDS;product=autonomous glycyl radical cofactor;protein_id=QYC95582.1;transl_table=11
+MZ560701.1	Genbank	CDS	108601	108825	.	+	0	ID=cds-QYC95583.1;Dbxref=NCBI_GP:QYC95583.1;Name=QYC95583.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95583.1;transl_table=11
+MZ560701.1	Genbank	CDS	108815	109081	.	+	0	ID=cds-QYC95584.1;Dbxref=NCBI_GP:QYC95584.1;Name=QYC95584.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95584.1;transl_table=11
+MZ560701.1	Genbank	CDS	109081	109296	.	+	0	ID=cds-QYC95585.1;Dbxref=NCBI_GP:QYC95585.1;Name=QYC95585.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95585.1;transl_table=11
+MZ560701.1	Genbank	CDS	109358	109816	.	+	0	ID=cds-QYC95586.1;Dbxref=NCBI_GP:QYC95586.1;Name=QYC95586.1;gbkey=CDS;product=endonuclease;protein_id=QYC95586.1;transl_table=11
+MZ560701.1	Genbank	CDS	109825	110367	.	+	0	ID=cds-QYC95587.1;Dbxref=NCBI_GP:QYC95587.1;Name=QYC95587.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95587.1;transl_table=11
+MZ560701.1	Genbank	CDS	110364	110711	.	+	0	ID=cds-QYC95588.1;Dbxref=NCBI_GP:QYC95588.1;Name=QYC95588.1;gbkey=CDS;product=valyl-tRNA synthetase;protein_id=QYC95588.1;transl_table=11
+MZ560701.1	Genbank	CDS	110791	111171	.	+	0	ID=cds-QYC95589.1;Dbxref=NCBI_GP:QYC95589.1;Name=QYC95589.1;Note=T4-like phage protein with Macro domain%2C Poa1p_like family (high-affinity ADP-ribose binding module)cyanophages only #T4 GC1557;gbkey=CDS;product=macro domain protein;protein_id=QYC95589.1;transl_table=11
+MZ560701.1	Genbank	CDS	111168	111380	.	+	0	ID=cds-QYC95590.1;Dbxref=NCBI_GP:QYC95590.1;Name=QYC95590.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95590.1;transl_table=11
+MZ560701.1	Genbank	CDS	111377	111583	.	+	0	ID=cds-QYC95591.1;Dbxref=NCBI_GP:QYC95591.1;Name=QYC95591.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95591.1;transl_table=11
+MZ560701.1	Genbank	CDS	111580	111762	.	+	0	ID=cds-QYC95592.1;Dbxref=NCBI_GP:QYC95592.1;Name=QYC95592.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95592.1;transl_table=11
+MZ560701.1	Genbank	CDS	111772	112353	.	+	0	ID=cds-QYC95593.1;Dbxref=NCBI_GP:QYC95593.1;Name=QYC95593.1;gbkey=CDS;product=thymidine kinase;protein_id=QYC95593.1;transl_table=11
+MZ560701.1	Genbank	CDS	112381	112593	.	+	0	ID=cds-QYC95594.1;Dbxref=NCBI_GP:QYC95594.1;Name=QYC95594.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95594.1;transl_table=11
+MZ560701.1	Genbank	CDS	112606	112908	.	+	0	ID=cds-QYC95595.1;Dbxref=NCBI_GP:QYC95595.1;Name=QYC95595.1;Note=Phage rI lysis inhibition regulator (ACLAME 1105);gbkey=CDS;product=rI lysis inhibition regulator;protein_id=QYC95595.1;transl_table=11
+MZ560701.1	Genbank	CDS	113010	113189	.	+	0	ID=cds-QYC95596.1;Dbxref=NCBI_GP:QYC95596.1;Name=QYC95596.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95596.1;transl_table=11
+MZ560701.1	Genbank	CDS	113197	113361	.	+	0	ID=cds-QYC95597.1;Dbxref=NCBI_GP:QYC95597.1;Name=QYC95597.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95597.1;transl_table=11
+MZ560701.1	Genbank	CDS	113358	113453	.	+	0	ID=cds-QYC95598.1;Dbxref=NCBI_GP:QYC95598.1;Name=QYC95598.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95598.1;transl_table=11
+MZ560701.1	Genbank	CDS	113453	113668	.	+	0	ID=cds-QYC95599.1;Dbxref=NCBI_GP:QYC95599.1;Name=QYC95599.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95599.1;transl_table=11
+MZ560701.1	Genbank	CDS	113726	113836	.	+	0	ID=cds-QYC95600.1;Dbxref=NCBI_GP:QYC95600.1;Name=QYC95600.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95600.1;transl_table=11
+MZ560701.1	Genbank	CDS	113833	114012	.	+	0	ID=cds-QYC95601.1;Dbxref=NCBI_GP:QYC95601.1;Name=QYC95601.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95601.1;transl_table=11
+MZ560701.1	Genbank	CDS	114014	114544	.	+	0	ID=cds-QYC95602.1;Dbxref=NCBI_GP:QYC95602.1;Name=QYC95602.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95602.1;transl_table=11
+MZ560701.1	Genbank	CDS	114554	115027	.	+	0	ID=cds-QYC95603.1;Dbxref=NCBI_GP:QYC95603.1;Name=QYC95603.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95603.1;transl_table=11
+MZ560701.1	Genbank	CDS	115024	116013	.	+	0	ID=cds-QYC95604.1;Dbxref=NCBI_GP:QYC95604.1;Name=QYC95604.1;gbkey=CDS;product=thioredoxin;protein_id=QYC95604.1;transl_table=11
+MZ560701.1	Genbank	CDS	116045	116311	.	+	0	ID=cds-QYC95605.1;Dbxref=NCBI_GP:QYC95605.1;Name=QYC95605.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95605.1;transl_table=11
+MZ560701.1	Genbank	CDS	116431	117411	.	+	0	ID=cds-QYC95606.1;Dbxref=NCBI_GP:QYC95606.1;Name=QYC95606.1;gbkey=CDS;product=thioredoxin;protein_id=QYC95606.1;transl_table=11
+MZ560701.1	Genbank	CDS	117550	117837	.	+	0	ID=cds-QYC95607.1;Dbxref=NCBI_GP:QYC95607.1;Name=QYC95607.1;gbkey=CDS;product=thioredoxin;protein_id=QYC95607.1;transl_table=11
+MZ560701.1	Genbank	CDS	117896	118423	.	+	0	ID=cds-QYC95608.1;Dbxref=NCBI_GP:QYC95608.1;Name=QYC95608.1;gbkey=CDS;product=thioredoxin;protein_id=QYC95608.1;transl_table=11
+MZ560701.1	Genbank	CDS	118486	119481	.	+	0	ID=cds-QYC95609.1;Dbxref=NCBI_GP:QYC95609.1;Name=QYC95609.1;gbkey=CDS;product=thioredoxin;protein_id=QYC95609.1;transl_table=11
+MZ560701.1	Genbank	CDS	119537	120472	.	+	0	ID=cds-QYC95610.1;Dbxref=NCBI_GP:QYC95610.1;Name=QYC95610.1;gbkey=CDS;product=thioredoxin;protein_id=QYC95610.1;transl_table=11
+MZ560701.1	Genbank	CDS	120535	121485	.	+	0	ID=cds-QYC95611.1;Dbxref=NCBI_GP:QYC95611.1;Name=QYC95611.1;gbkey=CDS;product=thioredoxin;protein_id=QYC95611.1;transl_table=11
+MZ560701.1	Genbank	CDS	121485	121790	.	+	0	ID=cds-QYC95612.1;Dbxref=NCBI_GP:QYC95612.1;Name=QYC95612.1;gbkey=CDS;product=thioredoxin;protein_id=QYC95612.1;transl_table=11
+MZ560701.1	Genbank	CDS	121790	122203	.	+	0	ID=cds-QYC95613.1;Dbxref=NCBI_GP:QYC95613.1;Name=QYC95613.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95613.1;transl_table=11
+MZ560701.1	Genbank	CDS	122181	122459	.	+	0	ID=cds-QYC95614.1;Dbxref=NCBI_GP:QYC95614.1;Name=QYC95614.1;gbkey=CDS;product=thioredoxin;protein_id=QYC95614.1;transl_table=11
+MZ560701.1	Genbank	CDS	122456	122812	.	+	0	ID=cds-QYC95615.1;Dbxref=NCBI_GP:QYC95615.1;Name=QYC95615.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95615.1;transl_table=11
+MZ560701.1	Genbank	CDS	122784	122951	.	+	0	ID=cds-QYC95616.1;Dbxref=NCBI_GP:QYC95616.1;Name=QYC95616.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95616.1;transl_table=11
+MZ560701.1	Genbank	CDS	122941	123111	.	+	0	ID=cds-QYC95617.1;Dbxref=NCBI_GP:QYC95617.1;Name=QYC95617.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95617.1;transl_table=11
+MZ560701.1	Genbank	CDS	123113	123526	.	+	0	ID=cds-QYC95618.1;Dbxref=NCBI_GP:QYC95618.1;Name=QYC95618.1;Note=Pin protease inhibitor;gbkey=CDS;product=protease inhibitor;protein_id=QYC95618.1;transl_table=11
+MZ560701.1	Genbank	CDS	123536	123715	.	+	0	ID=cds-QYC95619.1;Dbxref=NCBI_GP:QYC95619.1;Name=QYC95619.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95619.1;transl_table=11
+MZ560701.1	Genbank	CDS	123754	124227	.	+	0	ID=cds-QYC95620.1;Dbxref=NCBI_GP:QYC95620.1;Name=QYC95620.1;gbkey=CDS;product=recombination endonuclease VII;protein_id=QYC95620.1;transl_table=11
+MZ560701.1	Genbank	CDS	124224	126041	.	+	0	ID=cds-QYC95621.1;Dbxref=NCBI_GP:QYC95621.1;Name=QYC95621.1;gbkey=CDS;product=ribonucleotide reductase of class III (anaerobic)%2C large subunit;protein_id=QYC95621.1;transl_table=11
+MZ560701.1	Genbank	CDS	126038	126508	.	+	0	ID=cds-QYC95622.1;Dbxref=NCBI_GP:QYC95622.1;Name=QYC95622.1;gbkey=CDS;product=ribonucleotide reductase of class III (anaerobic)%2C activating protein;protein_id=QYC95622.1;transl_table=11
+MZ560701.1	Genbank	CDS	126501	126626	.	+	0	ID=cds-QYC95623.1;Dbxref=NCBI_GP:QYC95623.1;Name=QYC95623.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95623.1;transl_table=11
+MZ560701.1	Genbank	CDS	126619	126834	.	+	0	ID=cds-QYC95624.1;Dbxref=NCBI_GP:QYC95624.1;Name=QYC95624.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95624.1;transl_table=11
+MZ560701.1	Genbank	CDS	126837	127154	.	+	0	ID=cds-QYC95625.1;Dbxref=NCBI_GP:QYC95625.1;Name=QYC95625.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95625.1;transl_table=11
+MZ560701.1	Genbank	CDS	127072	127443	.	+	0	ID=cds-QYC95626.1;Dbxref=NCBI_GP:QYC95626.1;Name=QYC95626.1;Note=phage T4-like nrdH%2C anaerobic glutaredoxin # T4 GC 1519;gbkey=CDS;product=anaerobic glutaredoxin;protein_id=QYC95626.1;transl_table=11
+MZ560701.1	Genbank	CDS	127448	127597	.	+	0	ID=cds-QYC95627.1;Dbxref=NCBI_GP:QYC95627.1;Name=QYC95627.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95627.1;transl_table=11
+MZ560701.1	Genbank	CDS	127609	127791	.	+	0	ID=cds-QYC95628.1;Dbxref=NCBI_GP:QYC95628.1;Name=QYC95628.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95628.1;transl_table=11
+MZ560701.1	Genbank	CDS	127788	128036	.	+	0	ID=cds-QYC95629.1;Dbxref=NCBI_GP:QYC95629.1;Name=QYC95629.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95629.1;transl_table=11
+MZ560701.1	Genbank	CDS	128044	128337	.	+	0	ID=cds-QYC95630.1;Dbxref=NCBI_GP:QYC95630.1;Name=QYC95630.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95630.1;transl_table=11
+MZ560701.1	Genbank	CDS	128345	128479	.	+	0	ID=cds-QYC95631.1;Dbxref=NCBI_GP:QYC95631.1;Name=QYC95631.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95631.1;transl_table=11
+MZ560701.1	Genbank	CDS	128476	128676	.	+	0	ID=cds-QYC95632.1;Dbxref=NCBI_GP:QYC95632.1;Name=QYC95632.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95632.1;transl_table=11
+MZ560701.1	Genbank	sequence_feature	128740	128979	.	+	.	ID=id-MZ560701.1:128740..128979;Note=similar to hypothetical protein%3B disrupted by gaps;gbkey=misc_feature
+MZ560701.1	Genbank	CDS	129046	129378	.	+	0	ID=cds-QYC95633.1;Dbxref=NCBI_GP:QYC95633.1;Name=QYC95633.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95633.1;transl_table=11
+MZ560701.1	Genbank	CDS	129375	129602	.	+	0	ID=cds-QYC95634.1;Dbxref=NCBI_GP:QYC95634.1;Name=QYC95634.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95634.1;transl_table=11
+MZ560701.1	Genbank	CDS	129599	129868	.	+	0	ID=cds-QYC95635.1;Dbxref=NCBI_GP:QYC95635.1;Name=QYC95635.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95635.1;transl_table=11
+MZ560701.1	Genbank	CDS	129941	130498	.	+	0	ID=cds-QYC95636.1;Dbxref=NCBI_GP:QYC95636.1;Name=QYC95636.1;Note=T4-like phage RNA polymerase sigma factor for late transcription # T4-like phage gp55 #T4 GC0140;gbkey=CDS;product=RNA polymerase sigma factor for late transcription;protein_id=QYC95636.1;transl_table=11
+MZ560701.1	Genbank	CDS	130488	130697	.	+	0	ID=cds-QYC95637.1;Dbxref=NCBI_GP:QYC95637.1;Name=QYC95637.1;Note=Phage protein (ACLAME 855);gbkey=CDS;product=hypothetical protein;protein_id=QYC95637.1;transl_table=11
+MZ560701.1	Genbank	CDS	130699	131022	.	+	0	ID=cds-QYC95638.1;Dbxref=NCBI_GP:QYC95638.1;Name=QYC95638.1;Note=Phage protein (ACLAME 780);gbkey=CDS;product=hypothetical protein;protein_id=QYC95638.1;transl_table=11
+MZ560701.1	Genbank	CDS	130997	131203	.	+	0	ID=cds-QYC95639.1;Dbxref=NCBI_GP:QYC95639.1;Name=QYC95639.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95639.1;transl_table=11
+MZ560701.1	Genbank	CDS	131243	131416	.	+	0	ID=cds-QYC95640.1;Dbxref=NCBI_GP:QYC95640.1;Name=QYC95640.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95640.1;transl_table=11
+MZ560701.1	Genbank	CDS	131486	132505	.	+	0	ID=cds-QYC95641.1;Dbxref=NCBI_GP:QYC95641.1;Name=QYC95641.1;Note=recombination-related endonuclease Gp47;gbkey=CDS;product=recombination-related endonuclease;protein_id=QYC95641.1;transl_table=11
+MZ560701.1	Genbank	CDS	132502	132759	.	+	0	ID=cds-QYC95642.1;Dbxref=NCBI_GP:QYC95642.1;Name=QYC95642.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95642.1;transl_table=11
+MZ560701.1	Genbank	CDS	132746	132985	.	+	0	ID=cds-QYC95643.1;Dbxref=NCBI_GP:QYC95643.1;Name=QYC95643.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95643.1;transl_table=11
+MZ560701.1	Genbank	CDS	132982	134670	.	+	0	ID=cds-QYC95644.1;Dbxref=NCBI_GP:QYC95644.1;Name=QYC95644.1;Note=recombination-related endonuclease Gp46;gbkey=CDS;product=recombination-related endonuclease;protein_id=QYC95644.1;transl_table=11
+MZ560701.1	Genbank	CDS	134725	134913	.	+	0	ID=cds-QYC95645.1;Dbxref=NCBI_GP:QYC95645.1;Name=QYC95645.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95645.1;transl_table=11
+MZ560701.1	Genbank	CDS	134926	135342	.	+	0	ID=cds-QYC95646.1;Dbxref=NCBI_GP:QYC95646.1;Name=QYC95646.1;Note=Phage RNA polymerase binding protein (ACLAME 854);gbkey=CDS;product=RNA polymerase binding protein;protein_id=QYC95646.1;transl_table=11
+MZ560701.1	Genbank	CDS	135385	136071	.	+	0	ID=cds-QYC95647.1;Dbxref=NCBI_GP:QYC95647.1;Name=QYC95647.1;gbkey=CDS;product=sliding clamp DNA polymerase accessory protein;protein_id=QYC95647.1;transl_table=11
+MZ560701.1	Genbank	CDS	136147	137109	.	+	0	ID=cds-QYC95648.1;Dbxref=NCBI_GP:QYC95648.1;Name=QYC95648.1;gbkey=CDS;product=replication factor C small subunit / DNA polymerase clamp loader subunit;protein_id=QYC95648.1;transl_table=11
+MZ560701.1	Genbank	CDS	137111	137674	.	+	0	ID=cds-QYC95649.1;Dbxref=NCBI_GP:QYC95649.1;Name=QYC95649.1;Note=DNA polymerase clamp loader subunit Gp62;gbkey=CDS;product=DNA polymerase clamp loader subunit;protein_id=QYC95649.1;transl_table=11
+MZ560701.1	Genbank	CDS	137668	138045	.	+	0	ID=cds-QYC95650.1;Dbxref=NCBI_GP:QYC95650.1;Name=QYC95650.1;Note=Phage endoribonuclease translational repressor of early genes%2C regA;gbkey=CDS;product=endoribonuclease translational repressor of early genes;protein_id=QYC95650.1;transl_table=11
+MZ560701.1	Genbank	CDS	138035	138130	.	+	0	ID=cds-QYC95651.1;Dbxref=NCBI_GP:QYC95651.1;Name=QYC95651.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95651.1;transl_table=11
+MZ560701.1	Genbank	CDS	138127	140838	.	+	0	ID=cds-QYC95652.1;Dbxref=NCBI_GP:QYC95652.1;Name=QYC95652.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95652.1;transl_table=11
+MZ560701.1	Genbank	CDS	140879	141514	.	+	0	ID=cds-QYC95653.1;Dbxref=NCBI_GP:QYC95653.1;Name=QYC95653.1;gbkey=CDS;product=D-arabinose-5-phosphate isomerase;protein_id=QYC95653.1;transl_table=11
+MZ560701.1	Genbank	CDS	141511	141654	.	+	0	ID=cds-QYC95654.1;Dbxref=NCBI_GP:QYC95654.1;Name=QYC95654.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95654.1;transl_table=11
+MZ560701.1	Genbank	CDS	141696	143381	.	+	0	ID=cds-QYC95655.1;Dbxref=NCBI_GP:QYC95655.1;Name=QYC95655.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95655.1;transl_table=11
+MZ560701.1	Genbank	CDS	143366	143767	.	+	0	ID=cds-QYC95656.1;Dbxref=NCBI_GP:QYC95656.1;Name=QYC95656.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95656.1;transl_table=11
+MZ560701.1	Genbank	CDS	143822	144982	.	+	0	ID=cds-QYC95657.1;Dbxref=NCBI_GP:QYC95657.1;Name=QYC95657.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95657.1;transl_table=11
+MZ560701.1	Genbank	CDS	144979	145155	.	+	0	ID=cds-QYC95658.1;Dbxref=NCBI_GP:QYC95658.1;Name=QYC95658.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95658.1;transl_table=11
+MZ560701.1	Genbank	CDS	145134	145241	.	+	0	ID=cds-QYC95659.1;Dbxref=NCBI_GP:QYC95659.1;Name=QYC95659.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95659.1;transl_table=11
+MZ560701.1	Genbank	CDS	145262	145978	.	+	0	ID=cds-QYC95660.1;Dbxref=NCBI_GP:QYC95660.1;Name=QYC95660.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95660.1;transl_table=11
+MZ560701.1	Genbank	CDS	145978	146877	.	+	0	ID=cds-QYC95661.1;Dbxref=NCBI_GP:QYC95661.1;Name=QYC95661.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95661.1;transl_table=11
+MZ560701.1	Genbank	CDS	146879	147427	.	+	0	ID=cds-QYC95662.1;Dbxref=NCBI_GP:QYC95662.1;Name=QYC95662.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95662.1;transl_table=11
+MZ560701.1	Genbank	CDS	147528	148700	.	+	0	ID=cds-QYC95663.1;Dbxref=NCBI_GP:QYC95663.1;Name=QYC95663.1;gbkey=CDS;product=recombination protein;protein_id=QYC95663.1;transl_table=11
+MZ560701.1	Genbank	CDS	148693	149034	.	+	0	ID=cds-QYC95664.1;Dbxref=NCBI_GP:QYC95664.1;Name=QYC95664.1;gbkey=CDS;product=capsid and scaffold protein;protein_id=QYC95664.1;transl_table=11
+MZ560701.1	Genbank	CDS	149110	150486	.	+	0	ID=cds-QYC95665.1;Dbxref=NCBI_GP:QYC95665.1;Name=QYC95665.1;gbkey=CDS;product=DNA primase/helicase;protein_id=QYC95665.1;transl_table=11
+MZ560701.1	Genbank	CDS	150575	150949	.	+	0	ID=cds-QYC95666.1;Dbxref=NCBI_GP:QYC95666.1;Name=QYC95666.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95666.1;transl_table=11
+MZ560701.1	Genbank	CDS	151005	151322	.	+	0	ID=cds-QYC95667.1;Dbxref=NCBI_GP:QYC95667.1;Name=QYC95667.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95667.1;transl_table=11
+MZ560701.1	Genbank	CDS	151319	151510	.	+	0	ID=cds-QYC95668.1;Dbxref=NCBI_GP:QYC95668.1;Name=QYC95668.1;gbkey=CDS;product=discriminator of mRNA degradation;protein_id=QYC95668.1;transl_table=11
+MZ560701.1	Genbank	CDS	151512	151724	.	+	0	ID=cds-QYC95669.1;Dbxref=NCBI_GP:QYC95669.1;Name=QYC95669.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95669.1;transl_table=11
+MZ560701.1	Genbank	CDS	151785	152153	.	+	0	ID=cds-QYC95670.1;Dbxref=NCBI_GP:QYC95670.1;Name=QYC95670.1;gbkey=CDS;product=immunity;protein_id=QYC95670.1;transl_table=11
+MZ560701.1	Genbank	CDS	152215	152463	.	+	0	ID=cds-QYC95671.1;Dbxref=NCBI_GP:QYC95671.1;Name=QYC95671.1;gbkey=CDS;product=immunity;protein_id=QYC95671.1;transl_table=11
+MZ560701.1	Genbank	CDS	152527	152820	.	+	0	ID=cds-QYC95672.1;Dbxref=NCBI_GP:QYC95672.1;Name=QYC95672.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95672.1;transl_table=11
+MZ560701.1	Genbank	CDS	152822	153472	.	+	0	ID=cds-QYC95673.1;Dbxref=NCBI_GP:QYC95673.1;Name=QYC95673.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95673.1;transl_table=11
+MZ560701.1	Genbank	CDS	153474	153671	.	+	0	ID=cds-QYC95674.1;Dbxref=NCBI_GP:QYC95674.1;Name=QYC95674.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95674.1;transl_table=11
+MZ560701.1	Genbank	CDS	153691	154158	.	+	0	ID=cds-QYC95675.1;Dbxref=NCBI_GP:QYC95675.1;Name=QYC95675.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95675.1;transl_table=11
+MZ560701.1	Genbank	CDS	154198	155220	.	+	0	ID=cds-QYC95676.1;Dbxref=NCBI_GP:QYC95676.1;Name=QYC95676.1;gbkey=CDS;product=DNA primase/helicase;protein_id=QYC95676.1;transl_table=11
+MZ560701.1	Genbank	CDS	155217	155414	.	-	0	ID=cds-QYC95677.1;Dbxref=NCBI_GP:QYC95677.1;Name=QYC95677.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95677.1;transl_table=11
+MZ560701.1	Genbank	CDS	155503	156024	.	+	0	ID=cds-QYC95678.1;Dbxref=NCBI_GP:QYC95678.1;Name=QYC95678.1;Note=dCTP pyrophosphatase%2C phage- associated (ACLAME 965);gbkey=CDS;product=dCTP pyrophosphatase;protein_id=QYC95678.1;transl_table=11
+MZ560701.1	Genbank	CDS	156070	156306	.	+	0	ID=cds-QYC95679.1;Dbxref=NCBI_GP:QYC95679.1;Name=QYC95679.1;Note=head decoration protein (Soc);gbkey=CDS;product=head decoration protein;protein_id=QYC95679.1;transl_table=11
+MZ560701.1	Genbank	CDS	156411	156638	.	+	0	ID=cds-QYC95680.1;Dbxref=NCBI_GP:QYC95680.1;Name=QYC95680.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95680.1;transl_table=11
+MZ560701.1	Genbank	CDS	156652	156840	.	+	0	ID=cds-QYC95681.1;Dbxref=NCBI_GP:QYC95681.1;Name=QYC95681.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95681.1;transl_table=11
+MZ560701.1	Genbank	CDS	156837	157016	.	+	0	ID=cds-QYC95682.1;Dbxref=NCBI_GP:QYC95682.1;Name=QYC95682.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95682.1;transl_table=11
+MZ560701.1	Genbank	CDS	157016	157480	.	+	0	ID=cds-QYC95683.1;Dbxref=NCBI_GP:QYC95683.1;Name=QYC95683.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95683.1;transl_table=11
+MZ560701.1	Genbank	CDS	157482	157661	.	+	0	ID=cds-QYC95684.1;Dbxref=NCBI_GP:QYC95684.1;Name=QYC95684.1;Note=Molybdenum ABC transporter%2C periplasmic molybdenum-binding protein ModA (TC 3.A.1.8.1);gbkey=CDS;product=molybdenum ABC transporter%2C periplasmic molybdenum-binding protein;protein_id=QYC95684.1;transl_table=11
+MZ560701.1	Genbank	CDS	157658	157822	.	+	0	ID=cds-QYC95685.1;Dbxref=NCBI_GP:QYC95685.1;Name=QYC95685.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95685.1;transl_table=11
+MZ560701.1	Genbank	CDS	157878	158459	.	+	0	ID=cds-QYC95686.1;Dbxref=NCBI_GP:QYC95686.1;Name=QYC95686.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95686.1;transl_table=11
+MZ560701.1	Genbank	CDS	158517	159125	.	+	0	ID=cds-QYC95687.1;Dbxref=NCBI_GP:QYC95687.1;Name=QYC95687.1;Note=Phage ModA or ModB ribosyltransferase (ACLAME 972);gbkey=CDS;product=ribosyltransferase;protein_id=QYC95687.1;transl_table=11
+MZ560701.1	Genbank	CDS	159278	160024	.	+	0	ID=cds-QYC95688.1;Dbxref=NCBI_GP:QYC95688.1;Name=QYC95688.1;gbkey=CDS;product=putative anti-sigma factor;protein_id=QYC95688.1;transl_table=11
+MZ560701.1	Genbank	CDS	160027	160338	.	+	0	ID=cds-QYC95689.1;Dbxref=NCBI_GP:QYC95689.1;Name=QYC95689.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95689.1;transl_table=11
+MZ560701.1	Genbank	CDS	160335	161648	.	+	0	ID=cds-QYC95690.1;Dbxref=NCBI_GP:QYC95690.1;Name=QYC95690.1;gbkey=CDS;product=DNA helicase;protein_id=QYC95690.1;transl_table=11
+MZ560701.1	Genbank	CDS	161658	162335	.	+	0	ID=cds-QYC95691.1;Dbxref=NCBI_GP:QYC95691.1;Name=QYC95691.1;gbkey=CDS;product=exonuclease;protein_id=QYC95691.1;transl_table=11
+MZ560701.1	Genbank	CDS	162402	162896	.	+	0	ID=cds-QYC95692.1;Dbxref=NCBI_GP:QYC95692.1;Name=QYC95692.1;gbkey=CDS;product=transcriptional regulator;protein_id=QYC95692.1;transl_table=11
+MZ560701.1	Genbank	CDS	162896	163414	.	+	0	ID=cds-QYC95693.1;Dbxref=NCBI_GP:QYC95693.1;Name=QYC95693.1;Note=Phage transcriptional regulator (ACLAME 866);gbkey=CDS;product=transcriptional regulator;protein_id=QYC95693.1;transl_table=11
+MZ560701.1	Genbank	CDS	163424	163843	.	+	0	ID=cds-QYC95694.1;Dbxref=NCBI_GP:QYC95694.1;Name=QYC95694.1;Note=Phage transcriptional regulator (ACLAME 866);gbkey=CDS;product=transcriptional regulator;protein_id=QYC95694.1;transl_table=11
+MZ560701.1	Genbank	CDS	163903	164427	.	+	0	ID=cds-QYC95695.1;Dbxref=NCBI_GP:QYC95695.1;Name=QYC95695.1;gbkey=CDS;product=transcriptional regulator;protein_id=QYC95695.1;transl_table=11
+MZ560701.1	Genbank	CDS	164440	164712	.	+	0	ID=cds-QYC95696.1;Dbxref=NCBI_GP:QYC95696.1;Name=QYC95696.1;Note=Phage cef modifier of suppressor tRNAs (ACLAME 1240);gbkey=CDS;product=modifier of suppressor tRNAs;protein_id=QYC95696.1;transl_table=11
+MZ560701.1	Genbank	CDS	164712	165122	.	+	0	ID=cds-QYC95697.1;Dbxref=NCBI_GP:QYC95697.1;Name=QYC95697.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95697.1;transl_table=11
+MZ560701.1	Genbank	CDS	165125	165304	.	+	0	ID=cds-QYC95698.1;Dbxref=NCBI_GP:QYC95698.1;Name=QYC95698.1;Note=Phage protein (ACLAME 1508);gbkey=CDS;product=hypothetical protein;protein_id=QYC95698.1;transl_table=11
+MZ560701.1	Genbank	CDS	165307	165729	.	+	0	ID=cds-QYC95699.1;Dbxref=NCBI_GP:QYC95699.1;Name=QYC95699.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95699.1;transl_table=11
+MZ560701.1	Genbank	CDS	165793	167610	.	+	0	ID=cds-QYC95700.1;Dbxref=NCBI_GP:QYC95700.1;Name=QYC95700.1;gbkey=CDS;product=DNA topoisomerase large subunit;protein_id=QYC95700.1;transl_table=11
+MZ560701.1	Genbank	CDS	167653	168753	.	+	0	ID=cds-QYC95701.1;Dbxref=NCBI_GP:QYC95701.1;Name=QYC95701.1;gbkey=CDS;product=hypothetical protein;protein_id=QYC95701.1;transl_table=11
+MZ560701.1	Genbank	CDS	168846	169046	.	+	0	ID=cds-QYC95702.1;Dbxref=NCBI_GP:QYC95702.1;Name=QYC95702.1;gbkey=CDS;product=rIIA lysis inhibitor;protein_id=QYC95702.1;transl_table=11
+

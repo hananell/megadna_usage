@@ -1,0 +1,14 @@
+[project]
+name = "megadna-embeddings2"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "bcbio-gff>=0.7.1",
+    "bio>=1.8.1",
+    "megadna",
+]
+
+[tool.uv.sources]
+megadna = { path = "../external/megaDNA" }

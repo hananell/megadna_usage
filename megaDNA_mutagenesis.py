@@ -112,8 +112,8 @@ def mutate_start_codon(encoded_sequence: List[int], positions: range) -> List[in
 
 def main(argv=None) -> None:
     parser = argparse.ArgumentParser(description="Mutate start codons and measure model loss")
-    parser.add_argument("--fasta", default="sequence_trimmed.fasta", help="FASTA file containing the sequences (default: trimmed to 96k bp)")
-    parser.add_argument("--gff", default="sequence_trimmed.gff3", help="GFF3 file containing CDS annotations (default: trimmed to 96k bp)")
+    parser.add_argument("--fasta", default="sequence (1).fasta", help="FASTA file containing the sequences (default: trimmed to 96k bp)")
+    parser.add_argument("--gff", default="sequence (1).gff3", help="GFF3 file containing CDS annotations (default: trimmed to 96k bp)")
     parser.add_argument("--model", default="../external/megaDNA_phage_145M.pt", help="PyTorch model file")
     parser.add_argument("--device", default=None, choices=[None, "cpu", "cuda"], nargs="?",
                         help="Force device: 'cpu' or 'cuda'; default: auto-detect")
@@ -134,6 +134,28 @@ def main(argv=None) -> None:
 
     print(f"Loading gene annotations from {args.gff}")
     start_positions, end_positions, strand_positions = load_gff_annotations(args.gff)
+
+    # Trim sequences to 96k max model input length
+    max_length: int = 96000
+    original_length: int = len(sequences[args.seq_id])
+    if original_length > max_length:
+        print(f"Trimming sequence from {original_length} to {max_length} bp")
+        sequences[args.seq_id] = sequences[args.seq_id][:max_length]
+
+        # Filter GFF3 annotations to only include features within the trimmed region
+        filtered_starts: List[int] = []
+        filtered_ends: List[int] = []
+        filtered_strands: List[int] = []
+
+        for start, end, strand in zip(start_positions, end_positions, strand_positions):
+            # Keep only CDS features that are entirely within the trimmed region
+            if start < max_length and end <= max_length:
+                filtered_starts.append(start)
+                filtered_ends.append(end)
+                filtered_strands.append(strand)
+
+        print(f"Filtered GFF3 annotations: {len(start_positions)} -> {len(filtered_starts)} features")
+        start_positions, end_positions, strand_positions = filtered_starts, filtered_ends, filtered_strands
 
     random.seed(args.seed)
 

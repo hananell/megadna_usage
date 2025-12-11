@@ -1,0 +1,31 @@
+MEETING RECAP: Phage Lifecycle Classifier Strategy
+
+1. OBJECTIVE
+To develop a model capable of distinguishing between lysogenic phages (temperate/integrating) and lytic phages (virulent/always lytic). The goal is to surpass the current SOTA, Bacphlip.
+
+2. MODEL ARCHITECTURE & SCORING
+The model will utilize a regressive scoring system:
+1. 0.0: Lysogenic
+2. 1.0: Lytic
+3. 0.5: Noise / Non-biological input
+
+Key Differentiator: Unlike Bacphlip, which falsely classifies noise sequences as "Lytic" (score ~1), our model targets a neutral score (0.5) for ambiguous or noisy inputs to reduce false positives.
+
+Future Consideration:
+In the future, we will consider adding a preliminary step that classifies the given input as Phage or Not Phage. This would serve to filter out noise input upfront, rather than relying on the main classifier to output 0.5 for non-phage sequences.
+
+3. DATA STRATEGY
+To outperform Bacphlip, we cannot rely solely on its predictions for our training labels. We will curate a composite dataset using the following sources:
+1. Ground Truth (Lysogenic): Validated data from ProphageDB.
+2. High-Probability Lytic: Phages extracted via VRT enrichment (found outside bacteria, indicating a higher likelihood of being incapable of the lysogenic cycle).
+3. High-Confidence Bacphlip: A subset of MGV/UHGV where Bacphlip’s prediction confidence is extremely high.
+4. Noise Sequences (New Requirement): We must collect or synthesize noise sequences that are similar to sequences encountered in real-life input (e.g., environmental contaminants, sequencing errors), and annotate them with the 0.5 label for training.
+
+4. DEFINITION OF SUCCESS
+- Higher accuracy than Bacphlip on both biological classes.
+- Successful identification of garbage/noise sequences (outputting ~0.5) rather than misclassifying them as lytic.
+
+5. ACTION ITEMS
+1. Literature Review: Specifically review papers citing Bacphlip to analyze how newer tools benchmark against it.
+2. Dataset Construction: Compile all sources, ensuring the inclusion and annotation of 0.5-labeled noise sequences.
+3. Model Training: Train the model using cross-validation (benchmarking Bacphlip within the same folds for fair comparison).

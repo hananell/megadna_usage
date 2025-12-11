@@ -41,25 +41,53 @@ def encode_sequence(sequence: str, nt_vocab: List[str] = NT_VOCAB) -> List[int]:
     return [0] + [nt_vocab.index(n) if n in nt_vocab else 1 for n in sequence] + [5]
 
 
-def get_loss_for_sequence(model: torch.nn.Module, sequence: List[int], device: str) -> torch.Tensor:
-    """Get model loss (inferred) for a given encoded sequence.
+def get_loss_for_sequence(
+    model: torch.nn.Module,
+    sequence: List[int],
+    device: str,
+    positions: range | None = None,
+) -> torch.Tensor:
+    """Get model loss for a given encoded sequence.
 
-    The original notebook called `model(input_seq, return_value='loss')`. To make this
-    robust we try that call and fallback to typical model outputs when needed.
+    Args:
+        model: The megaDNA model.
+        sequence: Encoded DNA sequence (with start/end tokens).
+        device: Device to run inference on.
+        positions: Optional range of positions to compute local loss for.
+            If provided, returns the mean loss only at those positions.
+            If None, returns the global mean loss over the entire sequence.
+
+    Returns:
+        Loss tensor (scalar).
     """
-    input_seq = torch.tensor(sequence).unsqueeze(0).to(device)
+    input_seq: torch.Tensor = torch.tensor(sequence).unsqueeze(0).to(device)
     with torch.no_grad():
-        try:
-            loss = model(input_seq, return_value='loss')
-        except Exception:
-            # Fallbacks: some models return (loss, logits) or just logits; handle gracefully
-            out = model(input_seq)
-            if isinstance(out, tuple) and len(out) > 0:
-                loss = out[0]
-            else:
-                # Not a loss; attempt to compute a dummy loss (e.g., negative log-likelihood)
-                # This is a fail-safe to avoid crashing; caller may assert correctness.
-                loss = -torch.sum(out) if hasattr(out, 'sum') else torch.tensor(float('nan'))
+        # Get logits instead of loss so we can compute per-position loss
+        logits: torch.Tensor = model(input_seq, return_value='logits')
+        # logits shape: (batch, seq_len, vocab_size)
+        # Shift for next-token prediction: predict position i from position i-1
+        # labels are the input sequence shifted by 1
+        labels: torch.Tensor = input_seq[:, 1:]  # (batch, seq_len - 1)
+        preds: torch.Tensor = logits[:, :-1, :]  # (batch, seq_len - 1, vocab_size)
+
+        if positions is not None:
+            # Compute loss only at the specified positions
+            # Adjust positions for the shift (position i in encoded seq predicts i+1)
+            # So to get loss at position p, we need pred[p-1] predicting label[p-1]
+            pos_indices: List[int] = [p - 1 for p in positions if 0 < p < len(sequence)]
+            if not pos_indices:
+                return torch.tensor(float('nan'), device=device)
+
+            pos_preds: torch.Tensor = preds[0, pos_indices, :]  # (num_pos, vocab_size)
+            pos_labels: torch.Tensor = labels[0, pos_indices]  # (num_pos,)
+            loss: torch.Tensor = torch.nn.functional.cross_entropy(pos_preds, pos_labels)
+        else:
+            # Compute global mean loss
+            loss = torch.nn.functional.cross_entropy(
+                preds.reshape(-1, preds.shape[-1]),
+                labels.reshape(-1),
+                ignore_index=0,  # pad_id
+            )
     return loss
 
 
@@ -160,36 +188,66 @@ def main(argv=None) -> None:
     random.seed(args.seed)
 
     # encode the WT sequence
-    encoded_wt_sequence = encode_sequence(sequences[args.seq_id])
+    encoded_wt_sequence: List[int] = encode_sequence(sequences[args.seq_id])
     print("WT encoded length:", len(encoded_wt_sequence))
 
-    wt_loss = get_loss_for_sequence(model, encoded_wt_sequence, device)
-    print("WT loss:\n", wt_loss)
+    wt_loss: torch.Tensor = get_loss_for_sequence(model, encoded_wt_sequence, device)
+    print("WT global loss:", wt_loss.item())
 
-    print("Mutating start codons and computing losses...")
-    loss_start = []
+    print("Mutating start codons and computing losses at mutated positions...")
+    wt_losses_at_positions: List[torch.Tensor] = []
+    mutant_losses_at_positions: List[torch.Tensor] = []
+
     for j, (start, end, strand) in enumerate(zip(start_positions, end_positions, strand_positions)):
-        # clone the encoded sequence for mutation
-        encoded_mutant_sequence = list(encoded_wt_sequence)
         # GFF3 uses 1-based coordinates, but Biopython converts them to 0-based half-open intervals.
         # encode_sequence() adds a start token at position 0, so we add +1 to map sequence positions to encoded positions.
         if strand == 1:
-            positions = range(start + 1, start + 4)
+            positions: range = range(start + 1, start + 4)
         else:
             # negative strand; mutate the reverse start codon range
             positions = range(end - 2, end + 1)
 
-        mutated = mutate_start_codon(encoded_mutant_sequence, positions)
+        # Compute WT loss at these specific positions
+        wt_loss_at_pos: torch.Tensor = get_loss_for_sequence(
+            model, encoded_wt_sequence, device, positions=positions
+        )
+        wt_losses_at_positions.append(wt_loss_at_pos)
 
-        # get model loss for mutated sequence
-        try:
-            mutant_loss = get_loss_for_sequence(model, mutated, device)
-            loss_start.append(mutant_loss)
-        except Exception as exc:
-            print(f"Failed to evaluate mutant for entry {j}: {exc}")
-            loss_start.append(None)
+        # Extract WT nucleotides at positions
+        wt_nucs: List[int] = [encoded_wt_sequence[p] for p in positions]
 
-    print("Mutant losses for start codons (sample):", loss_start[:5])
+        # Create mutated sequence
+        mutated: List[int] = mutate_start_codon(list(encoded_wt_sequence), positions)
+
+        # Extract mutated nucleotides at positions
+        mut_nucs: List[int] = [mutated[p] for p in positions]
+
+        # Compute mutant loss at the same positions
+        mutant_loss_at_pos: torch.Tensor = get_loss_for_sequence(
+            model, mutated, device, positions=positions
+        )
+        mutant_losses_at_positions.append(mutant_loss_at_pos)
+
+        # Convert indices to nucleotide strings
+        wt_str: str = "".join(NT_VOCAB[n] for n in wt_nucs)
+        mut_str: str = "".join(NT_VOCAB[n] for n in mut_nucs)
+
+        if j < 5:
+            print(f"  Gene {j}: positions {list(positions)}")
+            print(f"    WT:  {wt_str}")
+            print(f"    Mut: {mut_str}")
+            print(
+                f"    WT loss={wt_loss_at_pos.item():.4f}, "
+                f"Mutant loss={mutant_loss_at_pos.item():.4f}, "
+                f"Delta={mutant_loss_at_pos.item() - wt_loss_at_pos.item():.4f}"
+            )
+            print()
+
+    print(f"\nProcessed {len(wt_losses_at_positions)} genes")
+    wt_mean: float = sum(l.item() for l in wt_losses_at_positions) / len(wt_losses_at_positions)
+    mut_mean: float = sum(l.item() for l in mutant_losses_at_positions) / len(mutant_losses_at_positions)
+    print(f"Mean WT loss at start codons: {wt_mean:.4f}")
+    print(f"Mean Mutant loss at start codons: {mut_mean:.4f}")
 
 
 if __name__ == "__main__":
